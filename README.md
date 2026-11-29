@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/softhubcodelab"><img src="https://img.shields.io/badge/GitHub-softhubcodelab-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=softhubcodelab&style=for-the-badge&color=6E40C9&label=Profile+Views" alt="Profile views" />
+  <a href="https://github.com/softhubcodelab"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://wa.me/923162960748"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="mailto:softhubcodelab@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
@@ -42,6 +43,15 @@
 | [🧮 BMI Calculator](https://github.com/softhubcodelab/BMI-Calculator) | A simple and clean BMI calculator | ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
 | [🎮 Crazy Fun Games](https://github.com/softhubcodelab/Crazy-Fun-Games) | A collection of crazy and fun browser games | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
 | [🔢 Number Guessing Game](https://github.com/softhubcodelab/Number-Guessing-Game) | A smart and interesting number guessing game | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+
+---
+
+## 📬 Contact Me
+
+- 📱 Phone / WhatsApp: [0316-2960748](https://wa.me/923162960748)
+- 📧 Email: [softhubcodelab@gmail.com](mailto:softhubcodelab@gmail.com)
+- 🐙 GitHub: [@softhubcodelab](https://github.com/softhubcodelab)
+- 📍 Karachi, Pakistan
 
 ---
 
