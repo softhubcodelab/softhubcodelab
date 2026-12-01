@@ -16,8 +16,9 @@
 ## 🧑‍💻 About Me
 
 - 💻  Web developer building modern and responsive websites and web apps, using AI to build faster and smarter
-- 🏢 Building under **SoftHub CodeLab**
 - 🛒 Building **online store, shopping store and online work websites**
+- 🏢 Building under **SoftHub CodeLab**
+- 🎓 Student at Bano Qabil, learning web development and building real projects
 - 🌱 Currently learning **website development with the full power of AI**
 - 📍 Karachi, Pakistan
 
