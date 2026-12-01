@@ -15,7 +15,7 @@
 
 ## 🧑‍💻 About Me
 
-- 💻 Web developer building modern and responsive websites and web apps, using **AI** to build faster and smarter
+- 💻  Web developer building modern and responsive websites and web apps, using AI to build faster and smarter
 - 🏢 Building under **SoftHub CodeLab**
 - 🛒 Building **online store, shopping store and online work websites**
 - 🌱 Currently learning **website development with the full power of AI**
@@ -32,6 +32,7 @@
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /> |
+| **AI Tools** | <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" /> |
 
 ---
 
@@ -69,7 +70,7 @@
 
 ## 🎯 Right Now
 
-🛒 Building online store websites &nbsp;•&nbsp; 🚀 Building web apps &nbsp;•&nbsp; 🤖 Using AI in web development &nbsp;•&nbsp; 📚 Learning every day
+🛒 Building online store websites &nbsp;•&nbsp; 🚀 Building web apps &nbsp;•&nbsp; 🤖 Using Claude in web development &nbsp;•&nbsp; 📚 Learning every day
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
