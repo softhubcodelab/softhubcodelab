@@ -15,10 +15,10 @@
 
 ## 🧑‍💻 About Me
 
-- 💻 AI & Full-Stack Web Developer, building web apps and small AI-powered tools
+- 💻 Web developer building modern and responsive websites and web apps, using **AI** to build faster and smarter
 - 🏢 Building under **SoftHub CodeLab**
-- 🎮 Making fun, interactive projects with JavaScript, like games and calculators
-- 🌱 Currently learning **AI agents, LLM apps and workflow automation**
+- 🛒 Building **online store, shopping store and online work websites**
+- 🌱 Currently learning **website development with the full power of AI**
 - 📍 Karachi, Pakistan
 
 ---
@@ -32,7 +32,6 @@
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /> |
-| **AI & Automation** | <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" /> |
 
 ---
 
@@ -70,7 +69,7 @@
 
 ## 🎯 Right Now
 
-🚀 Building web apps &nbsp;•&nbsp; 🤖 Exploring AI & automation &nbsp;•&nbsp; 📚 Learning something new every day &nbsp;•&nbsp; 🎮 Making fun projects
+🛒 Building online store websites &nbsp;•&nbsp; 🚀 Building web apps &nbsp;•&nbsp; 🤖 Using AI in web development &nbsp;•&nbsp; 📚 Learning every day
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
